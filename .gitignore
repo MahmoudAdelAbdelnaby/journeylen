@@ -45,3 +45,13 @@ coverage/
 # Temp files
 prd_text.txt
 read_docx.ps1
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Data & presentations
+*.pptx
+*.xlsx
